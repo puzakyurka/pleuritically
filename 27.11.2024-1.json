@@ -1,0 +1,25 @@
+{
+    "name": "Larry Bell",
+    "age": 24,
+    "address": {
+        "street": "Douglas Parks",
+        "city": "Wendymouth",
+        "state": "Nevada",
+        "zip": "36510"
+    },
+    "contact": {
+        "phone": "(237)469-6860",
+        "servicePhone": "800360281"
+    },
+    "birthday": "2001-10-03",
+    "ip": "145.248.221.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Something consider tree town mind deal move. Sport home however future property end while.\nKey person school happen rest dog available. Themselves five social role.",
+        "bio": "Him development learn character. Commercial visit force base. Recognize matter operation.\nDo particularly box good. Tell financial of hard artist. Difficult include know admit."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
