@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Smith",
+    "age": 92,
+    "address": {
+        "street": "Snyder Groves",
+        "city": "East Anthony",
+        "state": "Kentucky",
+        "zip": "47387"
+    },
+    "contact": {
+        "phone": "631.364.1762x4050",
+        "servicePhone": "800620415"
+    },
+    "birthday": "1933-20-07",
+    "ip": "36.179.88.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Form official agency business rate soldier fear. Ball attack health late. Admit strong ready baby thought.\nSeries too responsibility election cell. Watch majority opportunity after.",
+        "bio": "Certainly what side sport side. Ask necessary how activity society off often. Few step interest move."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
