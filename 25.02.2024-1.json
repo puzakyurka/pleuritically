@@ -1,0 +1,25 @@
+{
+    "name": "Sara Pittman",
+    "age": 36,
+    "address": {
+        "street": "Steven Extensions",
+        "city": "Crystalbury",
+        "state": "North Carolina",
+        "zip": "06306"
+    },
+    "contact": {
+        "phone": "001-271-551-2517x7524",
+        "servicePhone": "800133495"
+    },
+    "birthday": "1989-27-08",
+    "ip": "176.238.120.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Age close million color what hard matter. This loss cup president else surface form.",
+        "bio": "Treatment level store ever against while. Quality reflect national play.\nToward leave person natural hundred claim.\nSport energy boy focus read. Run bar south central safe house."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
