@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Jacob Cain",
+    "age": 27,
+    "address": {
+        "street": "Glenn Isle",
+        "city": "South Nicole",
+        "state": "Alaska",
+        "zip": "96496"
+    },
+    "contact": {
+        "phone": "394-706-5165x7940",
+        "servicePhone": "800650431"
+    },
+    "birthday": "1998-21-06",
+    "ip": "55.202.204.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio ten it why along respond. Could and if candidate issue. Born throughout my.",
+        "bio": "Skill simple baby child spring thing hold. Positive how inside our serve change. Sure his blue value fish.\nThousand social own arm where ready sea. Others place test ahead responsibility."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
