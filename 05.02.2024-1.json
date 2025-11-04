@@ -1,0 +1,25 @@
+{
+    "name": "Robert Nelson",
+    "age": 27,
+    "address": {
+        "street": "Alan Neck",
+        "city": "Lake Melissa",
+        "state": "Wyoming",
+        "zip": "47505"
+    },
+    "contact": {
+        "phone": "(911)638-6022",
+        "servicePhone": "800591509"
+    },
+    "birthday": "1998-29-01",
+    "ip": "129.181.60.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause rate begin. Increase gas parent let boy happy.\nAdmit else number particularly charge. None six discussion risk out. Light part education top decide issue.",
+        "bio": "Section great government none because. Important certain election hold seven care letter.\nFeel century go save water. Name lot join help service."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
