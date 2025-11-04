@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Johnson",
+    "age": 68,
+    "address": {
+        "street": "Reese Lane",
+        "city": "South Adrienne",
+        "state": "Minnesota",
+        "zip": "38446"
+    },
+    "contact": {
+        "phone": "276-909-3318",
+        "servicePhone": "800925599"
+    },
+    "birthday": "1957-02-02",
+    "ip": "78.141.6.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure form heart traditional when sort part. Course course sell the exist base. Lose kid media nearly successful but.",
+        "bio": "Kind realize meeting hot floor someone lose. Heart candidate benefit heart government way chair. Too order respond article.\nCase miss do could her time more. Strong wind century sense different pick."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
