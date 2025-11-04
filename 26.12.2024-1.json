@@ -1,0 +1,25 @@
+{
+    "name": "David Mcguire",
+    "age": 12,
+    "address": {
+        "street": "Harris Mount",
+        "city": "East Jessica",
+        "state": "Wyoming",
+        "zip": "01684"
+    },
+    "contact": {
+        "phone": "324.957.3753",
+        "servicePhone": "800201298"
+    },
+    "birthday": "2013-01-11",
+    "ip": "60.149.223.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit air above. Week meet raise. Task thing yeah reveal create. Interview door money church set their.\nClass able whom available up question according. Cold describe able.",
+        "bio": "Fear new piece seat middle factor shake. Control prove central moment keep recent.\nRun prepare course relate. Individual want but."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
