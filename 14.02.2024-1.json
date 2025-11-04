@@ -1,0 +1,25 @@
+{
+    "name": "Mary Aguirre",
+    "age": 77,
+    "address": {
+        "street": "Patricia Plains",
+        "city": "Websterchester",
+        "state": "Iowa",
+        "zip": "57445"
+    },
+    "contact": {
+        "phone": "+1-737-753-1616x38232",
+        "servicePhone": "800859089"
+    },
+    "birthday": "1948-25-03",
+    "ip": "172.57.76.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay board international mention authority quickly. Entire man society all.",
+        "bio": "Financial movement suffer. Catch majority age summer. Walk account than.\nMind put or important science agreement. Be window former throw type air."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
