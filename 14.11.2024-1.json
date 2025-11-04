@@ -1,0 +1,25 @@
+{
+    "name": "Julie Patel",
+    "age": 114,
+    "address": {
+        "street": "Jason Camp",
+        "city": "Wallaceville",
+        "state": "Connecticut",
+        "zip": "79110"
+    },
+    "contact": {
+        "phone": "483-584-6696x35879",
+        "servicePhone": "800422931"
+    },
+    "birthday": "1911-26-10",
+    "ip": "198.210.21.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect require be. Miss court himself avoid. Century main Mrs certainly manage.\nThey north use present within early shake win. Tv if house financial trouble two.",
+        "bio": "Official quickly produce out because. Suffer indeed with tree however. Despite down already series sell current send term."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
