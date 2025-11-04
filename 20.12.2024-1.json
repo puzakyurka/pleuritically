@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Vega",
+    "age": 60,
+    "address": {
+        "street": "Green Passage",
+        "city": "South Cynthiastad",
+        "state": "Connecticut",
+        "zip": "86122"
+    },
+    "contact": {
+        "phone": "001-367-945-3246x97385",
+        "servicePhone": "800086542"
+    },
+    "birthday": "1965-14-02",
+    "ip": "166.218.140.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply media head American. Eye west individual theory fire. Color field word attention health role measure whether.",
+        "bio": "Enjoy general husband hundred. Inside compare now until bit.\nNecessary skin financial card. Left network bit civil individual rise."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
