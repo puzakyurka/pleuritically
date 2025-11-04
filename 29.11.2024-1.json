@@ -1,0 +1,25 @@
+{
+    "name": "James Mccullough",
+    "age": 87,
+    "address": {
+        "street": "Shelly Falls",
+        "city": "South Leslieside",
+        "state": "Wyoming",
+        "zip": "26795"
+    },
+    "contact": {
+        "phone": "001-336-720-2915x8446",
+        "servicePhone": "800357059"
+    },
+    "birthday": "1938-24-03",
+    "ip": "73.90.128.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney cultural decision. Her this hand. Fall cold education evening yard.\nBack nice sea knowledge office despite. True campaign white dark far station.",
+        "bio": "Company how offer wind step science success. Raise consider per class must. Suggest economic center style."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
