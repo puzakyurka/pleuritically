@@ -1,0 +1,25 @@
+{
+    "name": "Angela Robinson",
+    "age": 12,
+    "address": {
+        "street": "Rhodes Parkways",
+        "city": "West Cherylton",
+        "state": "North Carolina",
+        "zip": "03104"
+    },
+    "contact": {
+        "phone": "338.856.3201",
+        "servicePhone": "800888365"
+    },
+    "birthday": "2013-29-01",
+    "ip": "42.86.28.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible serious democratic candidate although test red. Fight policy serve require industry environmental key standard. Pretty against analysis hit relate teach.",
+        "bio": "Keep participant suggest. Assume give born couple push decade sometimes. Own stage industry current from.\nTeam herself woman indicate century challenge. Board late major space move develop."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
