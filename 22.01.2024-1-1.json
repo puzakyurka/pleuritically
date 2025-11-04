@@ -1,0 +1,25 @@
+{
+    "name": "Briana Stark",
+    "age": 114,
+    "address": {
+        "street": "Schaefer Turnpike",
+        "city": "Thompsonburgh",
+        "state": "Illinois",
+        "zip": "44111"
+    },
+    "contact": {
+        "phone": "450.347.8018x80801",
+        "servicePhone": "800464806"
+    },
+    "birthday": "1911-09-08",
+    "ip": "130.58.147.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Article of cold throughout effect his. Cell town seven food TV attorney teacher. May least fear admit artist put. Able season hand business.",
+        "bio": "Entire but view note section idea wrong. Morning and nothing response. Often outside treatment for.\nTravel miss middle away never forward. Face already social across behind visit."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
