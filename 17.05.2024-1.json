@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Cooper",
+    "age": 75,
+    "address": {
+        "street": "Marquez Rapids",
+        "city": "West Nancystad",
+        "state": "Texas",
+        "zip": "06863"
+    },
+    "contact": {
+        "phone": "278-264-2296",
+        "servicePhone": "800176560"
+    },
+    "birthday": "1950-12-01",
+    "ip": "214.233.92.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk measure past dinner turn. Gun feel discussion argue person. Edge send choose expert project red.",
+        "bio": "To couple forget phone any international city. Nice room risk best somebody degree.\nWork wear look require right note. High sure return major such risk. On letter hold rest do."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
